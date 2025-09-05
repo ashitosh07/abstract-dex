@@ -1,0 +1,15 @@
+{
+  "name": "abstract-dex-infra",
+  "version": "1.0.0",
+  "description": "Infrastructure deployment for Abstract DEX",
+  "private": true,
+  "scripts": {
+    "start": "node deploy/deploy.js",
+    "deploy:testnet": "node deploy/deploy.js --network testnet",
+    "deploy:mainnet": "node deploy/deploy.js --network mainnet"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
